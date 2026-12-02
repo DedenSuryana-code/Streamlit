@@ -1,1 +1,2 @@
-<h3> ## INI ADALAH PROYEK TEST MEMBUAT APLIKASI DAN MENGHOSTINGNYA MENGGUNAKAN STREAMLIT ##</h3>
+# STREAMLIT
+Streamlit adalah framework atau pustaka library open-source untuk membangun aplikasi web interaktif dan aplikasi data secara cepat tanpa perlu menulis HTML, CSS, Javascript
